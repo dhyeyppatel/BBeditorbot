@@ -16,6 +16,13 @@
   group: 
 CMD*/
 
+var admins = [1123135015,];
+
+if (!admins.includes(user.telegramid)) {
+  Bot.sendMessage("⛔️ Only admins can use this command.");
+  return;
+}
+
 var accounts = User.getProperty("accounts") || {};
 
 if (Object.keys(accounts).length === 0) {
@@ -43,7 +50,7 @@ Api.sendMessage({
   parse_mode: "Markdown",
   reply_markup: {
     inline_keyboard: [
-      [{ text: "🗑 Delete Now", callback_data: "/delete_this_backup" }]
+      [{ text: "🗑 Delete Now", callback_data: "/deleteMsgAfter" }]
     ]
   }
 });

@@ -17,13 +17,13 @@
 CMD*/
 
 Bot.sendMessage(
-"*🔒 PRIVACY POLICY*\n\n" +
-"✅ We respect your privacy and data.\n" +
-"✅ Your BB API keys and bot IDs are stored securely and only visible to you.\n" +
-"✅ We DO NOT share, sell, or log any of your data externally.\n" +
-"✅ All saved data is scoped to your Telegram ID only.\n\n" +
-"🧠 You can delete your accounts or bots at any time using:\n" +
-"`/delete_acc` or `/delete_bot`\n\n" +
-"💡 This bot is designed to make your BB life easier — safely and privately."
+"*🔒 𝙿𝚁𝙸𝚅𝙰𝙲𝚈 𝙿𝙾𝙻𝙸𝙲𝚈*\n\n" +
+"✅ 𝚆𝚎 𝚛𝚎𝚜𝚙𝚎𝚌𝚝 𝚢𝚘𝚞𝚛 𝚙𝚛𝚒𝚟𝚊𝚌𝚢 𝚊𝚗𝚍 𝚍𝚊𝚝𝚊.\n" +
+"✅ 𝚈𝚘𝚞𝚛 𝙱𝙱 𝙰𝙿𝙸 𝚔𝚎𝚢𝚜 𝚊𝚗𝚍 𝚋𝚘𝚝 𝙸𝙳𝚜 𝚊𝚛𝚎 𝚜𝚝𝚘𝚛𝚎𝚍 𝚜𝚎𝚌𝚞𝚛𝚎𝚕𝚢 𝚊𝚗𝚍 𝚘𝚗𝚕𝚢 𝚟𝚒𝚜𝚒𝚋𝚕𝚎 𝚝𝚘 𝚢𝚘𝚞.\n" +
+"✅ 𝚆𝚎 𝙳𝙾 𝙽𝙾𝚃 𝚜𝚑𝚊𝚛𝚎, 𝚜𝚎𝚕𝚕, 𝚘𝚛 𝚕𝚘𝚐 𝚊𝚗𝚢 𝚘𝚏 𝚢𝚘𝚞𝚛 𝚍𝚊𝚝𝚊 𝚎𝚡𝚝𝚎𝚛𝚗𝚊𝚕𝚕𝚢.\n" +
+"✅ 𝙰𝚕𝚕 𝚜𝚊𝚟𝚎𝚍 𝚍𝚊𝚝𝚊 𝚒𝚜 𝚜𝚌𝚘𝚙𝚎𝚍 𝚝𝚘 𝚢𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝙸𝙳 𝚘𝚗𝚕𝚢.\n\n" +
+"🧠 𝚈𝚘𝚞 𝚌𝚊𝚗 𝚍𝚎𝚕𝚎𝚝𝚎 𝚢𝚘𝚞𝚛 𝚊𝚌𝚌𝚘𝚞𝚗𝚝𝚜 𝚘𝚛 𝚋𝚘𝚝𝚜 𝚊𝚝 𝚊𝚗𝚢 𝚝𝚒𝚖𝚎 𝚞𝚜𝚒𝚗𝚐:\n" +
+"`/delete_acc` 𝚘𝚛 `/delete_bot`\n\n" +
+"💡 𝚃𝚑𝚒𝚜 𝚋𝚘𝚝 𝚒𝚜 𝚍𝚎𝚜𝚒𝚐𝚗𝚎𝚍 𝚝𝚘 𝚖𝚊𝚔𝚎 𝚢𝚘𝚞𝚛 𝙱𝙱 𝚕𝚒𝚏𝚎 𝚎𝚊𝚜𝚒𝚎𝚛 — 𝚜𝚊𝚏𝚎𝚕𝚢 𝚊𝚗𝚍 𝚙𝚛𝚒𝚟𝚊𝚝𝚎𝚕𝚢."
 );
 

@@ -4,7 +4,10 @@
   need_reply: false
   auto_retry_time: 
   folder: Start
-  answer: *Managed By @dhyeygotyou*
+
+  <<ANSWER
+
+  ANSWER
 
   <<KEYBOARD
 
@@ -19,7 +22,6 @@ var currentBot = User.getProperty("current_bot") || "❌ Not Set";
 
 var api = "❌ Not Set";
 var botid = "❌ Not Set";
-
 if (accounts && accounts[currentAccount]) {
   api = accounts[currentAccount].token;
   var bots = accounts[currentAccount].bots || {};
@@ -28,22 +30,19 @@ if (accounts && accounts[currentAccount]) {
   }
 }
 
-var button = 
-[
+var buttons = [
   [{ title: "➕ Add Account", command: "/add_account" }, { title: "👥 Switch Account", command: "/switch_account" }],
-
-  [{ title: "⌨️  Add Command", command: "/add" }],
-  
   [{ title: "➕ Add Bot", command: "/add_bot" }, { title: "🤖 Switch Bot", command: "/switch_bot" }],
-  
-  ];
+  [{ title: "📋 List Commands", command: "/commands_list" }, { title: "🔍 Search Bot", command: "/search_bot" }],
+  [{ title: "➕ Add Command", command: "/add" }, { title: "🛠 Admin Panel", command: "/admin_panel" }],
+  [{ title: "📋 Get Bots", command: "/get_bots" }],
+];
 
-Bot.sendInlineKeyboard(button,
-  "*Welcome To Menu Builder Bot*\n\n"+
-  "🧪 *Current Account:* `" + currentAccount + "`\n"+
-  "⚙️ *Current Bot:* `" + currentBot + "`\n"+
-  "⚕️ *Api:* `" + api + "`\n"+
-  "🤖 *Bot ID:* `" + botid + "`\n\n"+
-  " 😊 *Everything is yours, Just iterations are mine*"
+Bot.sendInlineKeyboard(buttons,
+  "*👋 Welcome to BB Bot Manager*\n\n" +
+  "👤 *Account:* `" + currentAccount + "`\n" +
+  "🤖 *Bot:* `" + currentBot + "`\n" +
+  "🔑 *API Key:* `" + api + "`\n" +
+  "🆔 *Bot ID:* `" + botid + "`"
 );
 
